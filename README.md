@@ -1,16 +1,46 @@
-## Hi there 👋
+🏴‍☠️ **Matheus Muniz**
 
-<!--
-**Amtheus4/Amtheus4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 **Sobre mim**
 
-Here are some ideas to get you started:
+⚡ Estudante e técnico de Informática IFSULDEMINAS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Trabalhando com redes e internet
+
+🚀 Desenvolvedor de Tales Of The Universe
+
+🔥 Programo em Python, C++ e C#
+
+
+
+
+🏴‍☠️ **Estilo de vida**
+
+☠️ Fã de One Piece (melhor anime de todos)
+
+✝️ Católico (sem Deus nada seria possível)
+
+⚽ Corinthiano (VAI CURINTIA)
+
+
+
+
+🎯**Objetivos**
+
+✨ Evoluir como dev
+
+🏗️ Conseguir concluir o meu jogo
+
+👨‍👩‍👦 Formar uma família no futuro
+
+💭 Deixar minha marca no mundo
+
+
+
+
+🛠️** Em desenvolvimento...**
+		
+🔹 Aprendendo novas tecnologias
+
+🔹 Criando projetos
+
+🔹 Focalização em códigos
