@@ -15,7 +15,7 @@
 ````
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tetemmp09@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/amtheus_/)
-<!-- -->
+ 
 <div align="center">
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" height="50" alt="C"  />
   <img width="5" />
@@ -36,11 +36,12 @@
   <img src="https://github.com/tandpfun/skill-icons/raw/main/icons/MySQL-Dark.svg" height="50" alt="MySQL"  />
   <img width="5" />
 </div>
-
+<!--
 <p align="center"> 
 	<img height="160em" src="https://github-readme-stats.vercel.app/api?username=Amtheus4&theme=dracula&show_icons=true&hide_border=true&count_private=true"/> 
 	<img height="160em" src="https://github-readme-streak-stats.herokuapp.com/?user=Amtheus4&theme=dracula&hide_border=true"/> 
 </p>
+-->
 <p align="center"> 
 <img src="https://media.giphy.com/media/12K8GGWstl229G/giphy.gif" width="250px" />
 	</p>
